@@ -1,0 +1,58 @@
+div {
+    background-color: antiquewhite;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 10px 10px 100px black, 1px 1px 10px antiquewhite;
+    text-align: center;
+    border-style: outset;
+    border-width: 5px;
+    border-color: rgb(110, 110, 233);
+    border-radius: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: omo;
+    animation-duration: 5s;
+
+
+}
+
+h1{
+    color:antiquewhite;
+    text-align: center;
+    padding-top: 30px;
+    border-top-style: groove;
+    text-shadow: 5px 5px 5px blue, 5px 5px 5px antiquewhite;
+
+
+}
+
+body{
+    background: linear-gradient(to top,rgb(42, 42, 190), black);
+    background-repeat: no-repeat;
+    background-attachment:fixed ;
+
+}
+
+img {
+
+    width: 100px;
+    height: 100px;
+    border-radius: 200px;
+
+}
+
+button {
+    background-color: gray;
+    color: black;
+    
+}
+
+h3 {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+@keyframes omo{
+    from {margin-left: 100%;}
+    to{margin-left: 15%;}
+}
